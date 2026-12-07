@@ -1,0 +1,286 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+p,h1,h2,h3,h4,h5,a{
+    font-family: var(--font);
+}
+p,a{
+    color: var(--text);
+    text-decoration: none;
+}
+html{
+    background: var(--background-color);
+}
+
+/*Variables*/
+:root{
+    --background-color:#FAF7F2;
+    --dark-green:#5E8C61;
+    --light-green:#DDEED8;
+    --font:"Noto Sans JP", sans-serif;
+    --caution-color:#EF5350;
+    --warning-color:#e6bc3c;
+    --text:#333;
+    --strtyp-room-background: #F3E6D3;
+    --strtyp-room:#8A6842;
+    --strtyp-fridge-background:#DDEEF2;
+    --strtyp-fridge:#4F7F8C;
+    --strtyp-freezer-background:#E1E7F5;
+    --strtyp-freezer:#5570A3;
+}
+
+/*text-style*/
+.caution{
+    color: var(--caution-color);
+}
+.title{
+    color: var(--dark-green);
+}
+/*共通style*/
+.container{
+    margin: 4% 2%;
+}
+img{
+    width: 5rem;
+    height: 5rem;
+}
+button{
+    color: var(--dark-green);
+    background-color: #fff;
+    border: 1.5px solid var(--dark-green);
+    border-radius: 5px;
+    padding: 0.5rem 1.5rem;
+}
+input,select{
+    height: 2.5rem;
+    margin: 0.3rem 0 1.5rem;
+    border: 1px solid #333;
+    border-radius: 3px;
+}
+textarea{
+    height: 10rem;
+}
+hr{
+    color: rgba(0,0,0,.08);
+    height: 1px;
+}
+
+/*header-style*/
+header{
+    display: flex;
+    justify-content: space-between;
+}
+header a{
+    display: flex;
+    align-items: center;
+    margin: 1.3rem 2rem;
+}
+header img{
+    width: 5rem;
+    aspect-ratio: 1/1.2;
+    margin-right: 1.3rem;
+}
+/*共通スタイル*/
+.white-container{
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 3rem 10rem;
+    margin: 2rem 5rem;
+}
+
+
+/*HomePageStyle*/
+/*Today's-List-Styel*/
+.list-header{
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.list-header .left{
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+.today-list{
+    background-color: #fff;
+    padding: 1rem;
+    width: auto;
+    height: 19.5rem;
+    box-shadow: 0 0 5px gray;
+    border-radius: 1rem;
+}
+.today-list > .today-list-items{
+    max-height: 10rem;
+    display: flex;
+    gap: 1rem;
+    overflow-y: auto;
+    flex-wrap: wrap;
+}
+.today-list a{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+.exp-today,
+.exp-before{
+    width: fit-content;
+    margin-top: 0.5rem;
+    padding: 0.1rem 0.3rem;
+    border-radius: 10px;
+    font-weight: bold;
+}
+.exp-today{
+    color: var(--caution-color);
+    border: 2px solid var(--caution-color);
+}
+.exp-before{
+    color: var(--warning-color);
+    border: 2px solid var(--warning-color);
+}
+.food-list{
+    margin-top: 1.5rem;
+}
+.foods-list-items{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 2.5rem 1rem;
+}
+
+.food-card{
+    background-color: #fff;
+    padding: 1.3rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    border-radius: 1rem;
+}
+.food-card a{
+    display: flex;
+    gap: 2rem;
+}
+.datalist-page-btn{
+    display: flex;
+    flex-direction: row-reverse;
+    margin-top: 0.3rem;
+}
+.delete-btn button{
+    color: var(--caution-color);
+    border-color: var(--caution-color);
+}
+.storage-typ{
+    width: fit-content;
+    border-radius: 10px;
+    margin: 0.3rem 0;
+    padding: 0.3rem 0.8rem;
+}
+.strtyp-room{
+    color: var(--strtyp-room);
+    background-color: var(--strtyp-room-background);
+}
+.strtyp-fridge{
+    color: var(--strtyp-fridge);
+    background-color: var(--strtyp-fridge-background);
+}
+.strtyp-freezer{
+    color: var(--strtyp-freezer);
+    background-color: var(--strtyp-freezer-background);
+}
+
+.register-btn {
+    display: flex;
+    flex-direction: row-reverse;
+    align-self: center;
+}
+.register-btn a{
+    padding: 1rem 2rem;
+    color: #ffffff;
+    background-color: var(--dark-green);
+    border: 1px solid;
+    border-radius: 5px;
+}
+/*DeleteCuation Popup Section*/
+.deleteCautionPopup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    text-align: center;
+    align-content: center;
+    background-color: #ffffff;
+    border: solid var(--dark-green) 1px;
+    border-radius: 30px;
+    width: 60rem;
+    height: 30rem;
+}
+
+/*Register-Page-Style*/
+.register-form div{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+.radio-btn div{
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.radio-btn input{
+    margin: 0;
+    margin-left: 1rem;
+    width: 1.2rem;
+}
+.submit-btn{
+    height: 3.5rem;
+    margin-top: 3rem;
+    color: #ffffff;
+    background-color: var(--dark-green);
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+/*DatalistPage*/
+.food-detail-card{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+.food-detail{
+    display: flex;
+    gap: 3rem;
+}
+.food-detail p{
+    margin-bottom: 1rem;
+}
+.select-button{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+.select-button>.delete>button{
+    color: #fff;
+    background-color: var(--caution-color);
+    border: none;
+    width: 11rem;
+    height: 3rem;
+    margin-top: 3rem;
+}
+.select-button>button, .edit>button{
+    color: #fff;
+    background-color: var(--dark-green);
+    border: none;
+    width: 11rem;
+    height: 3rem;
+    margin-top: 3rem;
+}
+
+@media(max-width:768px){
+    #register-btn-down a{
+        display: none;
+    }
+    .white-container{
+        margin: 2rem 0 0;
+        padding: 2rem 1rem ;
+    }
+}

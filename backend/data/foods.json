@@ -1,0 +1,64 @@
+[
+    {
+        "name": "Example C",
+        "category": "冷凍食品",
+        "image": "food_reitou_syokuhin.png",
+        "storageType": "冷凍",
+        "expirationDates": {
+            "賞味期限": null,
+            "消費期限": "2027-01-21"
+        },
+        "expirationType": "消費期限",
+        "registrationDate": "2026-08-05",
+        "memo": "",
+        "isEstimated": false,
+        "id": 3,
+        "note": ""
+    },
+    {
+        "name": "ささみ",
+        "category": "肉",
+        "storageType": "冷蔵",
+        "expirationDates": {
+            "賞味期限": null,
+            "消費期限": "2026-08-13"
+        },
+        "expirationType": "消費期限",
+        "registrationDate": "2026-08-13",
+        "memo": "",
+        "isEstimated": false,
+        "image": "food_niku_katamari_abura.png",
+        "id": 7
+    },
+    {
+        "name": "べビスタ",
+        "category": "お菓子",
+        "storageType": "常温",
+        "expirationDates": {
+            "賞味期限": "2026-09-10",
+            "消費期限": null
+        },
+        "expirationType": "賞味期限",
+        "registrationDate": "2026-09-10",
+        "memo": "",
+        "isEstimated": false,
+        "image": "potatochips.png",
+        "id": 18
+    },
+    {
+        "name": "納豆",
+        "category": "その他",
+        "storageType": "冷蔵",
+        "expirationDates": {
+            "賞味期限": null,
+            "消費期限": "2026-12-03"
+        },
+        "expirationType": "消費期限",
+        "registrationDate": "2026-12-02",
+        "memo": "",
+        "isEstimated": false,
+        "image": "food_box.png",
+        "id": 19,
+        "note": ""
+    }
+]

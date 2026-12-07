@@ -1,0 +1,34 @@
+[
+    {
+        "name": "牛乳",
+        "storageType": "冷蔵",
+        "expirationDates": {
+            "賞味期限": 7,
+            "消費期限": 3
+        }
+    },
+    {
+        "name": "バジル",
+        "storageType": "常温",
+        "expirationDates": {
+            "賞味期限": 7,
+            "消費期限": 3
+        }
+    },
+    {
+        "name": "鮭",
+        "storageType": "冷凍",
+        "expirationDates": {
+            "賞味期限": 30,
+            "消費期限": 45
+        }
+    },
+    {
+        "name": "ベーコン",
+        "storageType": "冷凍",
+        "expirationDates": {
+            "賞味期限": 30,
+            "消費期限": 45
+        }
+    }
+]
